@@ -1,0 +1,40 @@
+.container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 0 16px;
+  text-align: left;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input,
+select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #888;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.summary {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #888;
+  border-radius: 8px;
+}
